@@ -19,6 +19,8 @@ of text
 |Group member 2 | fdafdaf|Release Manager|
 |Group member 3 | dafdsaf|Devops Lead|
 
+![](https://github.com/rvirani1dc/week6Demo/blob/bb7450f41d0e69bb477790a85a0e63ac1d0c08d5/doc/img/gitcomic.png)
+
 `PS C:\Users\rkvirani> java --version`
 `openjdk 17.0.8.1 2023-08-24 LTS`
 `OpenJDK Runtime Environment Microsoft-8297089 (build 17.0.8.1+1-LTS)`
