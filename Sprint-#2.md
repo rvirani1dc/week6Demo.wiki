@@ -1,1 +1,3 @@
 # Sprint 2 things...
+
+![](https://github.com/rvirani1dc/week6Demo/blob/f996da67f4fa4bde15c33feb09b9da91c6569f19/doc/img/funny-lotr-2.avif)
